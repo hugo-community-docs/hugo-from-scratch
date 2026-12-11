@@ -1,4 +1,4 @@
-{{- $minHugoVersion := "0.158.0" -}}
+{{- $minHugoVersion := "0.172.0" -}}
 {{- if lt hugo.Version $minHugoVersion -}}
 	{{- errorf "Please upgrade Hugo to v%s or later." $minHugoVersion -}}
 {{- end -}}
@@ -10,5 +10,8 @@
 		{{ block "main" . }}{{ end }}
 		{{ partial "footer.html" . }}
 		{{ partial "components/scroll-to-top.html" . }}
+		{{ if site.Params.search }}
+			{{ partial "components/search.html" . }}
+		{{ end }}
 	</body>
 </html>

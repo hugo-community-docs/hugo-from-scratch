@@ -4,5 +4,8 @@
 		{{ range site.Menus.main }}
 			<a href="{{ .URL }}">{{ .Name }}</a>
 		{{ end }}
+		{{ if site.Params.search }}
+			<button type="button" class="yr-search-trigger" command="show-modal" commandfor="yr-search-dialog">{{ i18n `nav.search` | default `Search` }}</button>
+		{{ end }}
 	</nav>
 </header>

@@ -10,4 +10,4 @@ cd hugo-from-scratch
 hugo server
 ```
 
-The minimal Hugo version is v0.158.0.
+The minimal Hugo version is v0.172.0.

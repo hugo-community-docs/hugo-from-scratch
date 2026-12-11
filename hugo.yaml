@@ -31,5 +31,14 @@ markup:
       link:
         useEmbedded: always
 
+search:
+  enable: true
+  fragments: true
+  includes:
+    - kind: home
+    - kind: page
+    - kind: section
+
 params:
+  search: true  # see themes/my-theme/assets/my-theme/components/search
   scrollToTop: true  # see main.css and main.js in themes/my-theme/assets/my-theme/core
